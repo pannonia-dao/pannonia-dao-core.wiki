@@ -1,7 +1,6 @@
 ## 📚 Tartalomjegyzék
 
 - [📘 Mi az a DAO?](#-mi-az-a-dao)
-- [🇭🇺 Pannonia-DAO küldetése](#-pannonia-dao-küldetése)
 - [⚙️ Hogyan működik egy DAO?](#-hogyan-működik-egy-dao)
 - [🌱 Ökoszisztéma-haszon](#-ökoszisztéma-haszon)
 - [🗺️ Működési modell (mermaid)](#-működési-modell-mermaid)
