@@ -1,15 +1,10 @@
-## 📚 Tartalomjegyzék
+🤖 Mi az a DAO?
 
-- [📘 Mi az a DAO?](#-mi-az-a-dao)
-- [⚙️ Hogyan működik egy DAO?](#-hogyan-működik-egy-dao)
-- [🌱 Ökoszisztéma-haszon](#-ökoszisztéma-haszon)
-- [🗺️ Működési modell (mermaid)](#-működési-modell-mermaid)
-- [📊 Példák a Pannonia-DAO-ban](#-példák-a-pannonia-dao-ban)
-- [📜 Alaptörvény](https://github.com/pannonia-dao/pannonia-dao-core/wiki/📜-Alaptorveny)
-- [⚖️ Szabályozási Keretek](https://github.com/pannonia-dao/pannonia-dao-core/wiki/⚖️-Szabalyozas)
-- [🤖 Robotstratégia](https://github.com/pannonia-dao/pannonia-dao-core/wiki/🤖-Robotstrategia)
-- [🛡️ Védelmi Robotika](https://github.com/pannonia-dao/pannonia-dao-core/wiki/🛡️-Vedelmi-Robotika)
-- [📆 Transzformációs Ütemterv](https://github.com/pannonia-dao/pannonia-dao-core/wiki/📆-Transzformacio-2032)
-- [💰 Induló Költségvetés](https://github.com/pannonia-dao/pannonia-dao-core/wiki/💰-Indulo-Koltsegvetes)
-- [🌿 Zöldenergia Stratégia](https://github.com/pannonia-dao/pannonia-dao-core/wiki/🌿-Zoldenergia-Strategia)
-- [💧 Vízmegtartó Stratégia](https://github.com/pannonia-dao/pannonia-dao-core/wiki/💧-Vizmegtarto-Strategia)
+A DAO (Decentralizált Autonóm Szervezet) egy olyan blokklánc-alapú szervezet, amelyben a döntések közösségi szavazással, automatizált logikával születnek és okosszerződések révén hajtódnak végre. Célja az átlátható, igazságos és fenntartható társadalmi működés.
+
+Főbb jellemzői
+
+🗳️ Token-alapú szavazás minden döntéshez
+🤝 Kollektív irányítás központi hatalom nélkül
+📜 Automatizált és átlátható végrehajtás
+♻️ Beépített etikai és ökológiai szűrők
